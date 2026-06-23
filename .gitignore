@@ -1,0 +1,6 @@
+# local chat log (per-machine, not shared)
+lanchat.db
+
+# python bytecode
+__pycache__/
+*.py[cod]
